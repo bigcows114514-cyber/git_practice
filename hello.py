@@ -1,1 +1,1 @@
-print("hello 114514")
+print("hello 你是一個一個一個啊啊啊啊啊")
