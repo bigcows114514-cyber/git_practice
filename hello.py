@@ -1,1 +1,1 @@
-print("hello 吃完有獎勵 吃不完有懲罰")
+print("hello 昏睡紅茶")
